@@ -6,8 +6,4 @@ export default defineConfig({
   dts: true,
   sourcemap: true,
   clean: true,
-  // Bundle JSON data files into the output
-  loader: {
-    ".json": "copy",
-  },
 });

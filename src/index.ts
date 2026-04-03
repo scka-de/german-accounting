@@ -1,10 +1,5 @@
-// JSON data files are bundled with the package at compile time.
-// eslint-disable-next-line @typescript-eslint/ban-ts-comment
-// @ts-ignore — tsup bundles these; TypeScript resolveJsonModule handles types
 import skr03Data from "./data/skr03.json";
-// @ts-ignore
 import skr04Data from "./data/skr04.json";
-// @ts-ignore
 import mccData from "./data/mcc_skr_mapping.json";
 
 import { Kontenrahmen } from "./kontenrahmen.js";
@@ -28,7 +23,6 @@ export { MCCMapper } from "./mcc.js";
  * const konto = SKR03.get("4650");
  * // { konto: "4650", name: "Bewirtungskosten", klasse: 4, ... }
  */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const SKR03 = new Kontenrahmen(skr03Data as any);
 
 /**
@@ -39,10 +33,8 @@ export const SKR03 = new Kontenrahmen(skr03Data as any);
  * import { SKR04 } from "german-accounting";
  * const konto = SKR04.get("6640");
  */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const SKR04 = new Kontenrahmen(skr04Data as any);
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const _mapper = new MCCMapper(mccData as any);
 
 /**
