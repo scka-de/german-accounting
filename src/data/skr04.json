@@ -11,84 +11,84 @@
   },
   "klassen": [
     {
-      "id": 0,
       "name": "Anlagevermögen",
       "range": [
         0,
         999
-      ]
+      ],
+      "klasse": 0
     },
     {
-      "id": 1,
       "name": "Umlaufvermögen",
       "range": [
         1000,
         1999
-      ]
+      ],
+      "klasse": 1
     },
     {
-      "id": 2,
       "name": "Eigenkapitalkonten",
       "range": [
         2000,
         2999
-      ]
+      ],
+      "klasse": 2
     },
     {
-      "id": 3,
       "name": "Fremdkapitalkonten",
       "range": [
         3000,
         3999
-      ]
+      ],
+      "klasse": 3
     },
     {
-      "id": 4,
       "name": "Betriebliche Erträge",
       "range": [
         4000,
         4999
-      ]
+      ],
+      "klasse": 4
     },
     {
-      "id": 5,
       "name": "Betriebliche Aufwendungen (Materialaufwand)",
       "range": [
         5000,
         5999
-      ]
+      ],
+      "klasse": 5
     },
     {
-      "id": 6,
       "name": "Betriebliche Aufwendungen (sonstige)",
       "range": [
         6000,
         6999
-      ]
+      ],
+      "klasse": 6
     },
     {
-      "id": 7,
       "name": "Weitere Erträge und Aufwendungen",
       "range": [
         7000,
         7999
-      ]
+      ],
+      "klasse": 7
     },
     {
-      "id": 8,
       "name": "Frei / Ergebniskonten",
       "range": [
         8000,
         8999
-      ]
+      ],
+      "klasse": 8
     },
     {
-      "id": 9,
       "name": "Vortrags- und statistische Konten",
       "range": [
         9000,
         9999
-      ]
+      ],
+      "klasse": 9
     }
   ],
   "konten": [

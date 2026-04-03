@@ -7,72 +7,73 @@
     "source": "Curated from publicly available Kontenrahmen documentation. Not an official DATEV product.",
     "license": "MIT",
     "status": "draft — contributions and corrections welcome",
-    "sachkontenlaenge": 4
+    "sachkontenlaenge": 4,
+    "last_updated": "2026-04-03"
   },
   "klassen": [
     {
-      "id": 0,
       "name": "Anlage- und Kapitalkonten",
       "range": [
         0,
         999
-      ]
+      ],
+      "klasse": 0
     },
     {
-      "id": 1,
       "name": "Finanz- und Privatkonten",
       "range": [
         1000,
         1999
-      ]
+      ],
+      "klasse": 1
     },
     {
-      "id": 2,
       "name": "Abgrenzungskonten",
       "range": [
         2000,
         2999
-      ]
+      ],
+      "klasse": 2
     },
     {
-      "id": 3,
       "name": "Wareneingangs- und Bestandskonten",
       "range": [
         3000,
         3999
-      ]
+      ],
+      "klasse": 3
     },
     {
-      "id": 4,
       "name": "Betriebliche Aufwendungen",
       "range": [
         4000,
         4999
-      ]
+      ],
+      "klasse": 4
     },
     {
-      "id": 7,
       "name": "Bestände an Erzeugnissen",
       "range": [
         7000,
         7999
-      ]
+      ],
+      "klasse": 7
     },
     {
-      "id": 8,
       "name": "Erlöskonten",
       "range": [
         8000,
         8999
-      ]
+      ],
+      "klasse": 8
     },
     {
-      "id": 9,
       "name": "Vortrags- und statistische Konten",
       "range": [
         9000,
         9999
-      ]
+      ],
+      "klasse": 9
     }
   ],
   "konten": [

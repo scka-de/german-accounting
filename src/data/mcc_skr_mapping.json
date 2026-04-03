@@ -10,7 +10,8 @@
     "default_gegenkonto": "1200 (Bank) for SKR03, 1800 for SKR04",
     "license": "MIT",
     "status": "draft — contributions and corrections welcome",
-    "notes": "This mapping assumes a typical German SME (Einzelunternehmen, GmbH, UG). Industry-specific mappings may differ. Always confirm with Steuerberater for edge cases."
+    "notes": "This mapping assumes a typical German SME (Einzelunternehmen, GmbH, UG). Industry-specific mappings may differ. Always confirm with Steuerberater for edge cases.",
+    "last_updated": "2026-04-03"
   },
   "mappings": [
     {
