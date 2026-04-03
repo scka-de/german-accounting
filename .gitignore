@@ -7,6 +7,13 @@ CLAUDE.md
 node_modules/
 dist/
 
+# Generated — copied from root-level JSON files by prebuild script
+src/data/
+
+# Internal planning docs
+german-accounting-spec.md
+TODOS.md
+
 # Python
 __pycache__/
 *.py[cod]
