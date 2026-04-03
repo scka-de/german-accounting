@@ -54,7 +54,7 @@ jobs:
         run: npm install --no-save ajv-cli ajv-formats
 
       - name: Validate skr03.json against schema
-        run: npx ajv validate -s schemas/skr03.schema.json -d skr03.json --spec=draft2020 -c ajv-formats
+        run: npx ajv validate -s schemas/skr03.schema.json -d src/data/skr03.json --spec=draft2020 -c ajv-formats
 
       - name: Validate mcc_skr_mapping.json against schema
-        run: npx ajv validate -s schemas/mcc_skr_mapping.schema.json -d mcc_skr_mapping.json --spec=draft2020 -c ajv-formats
+        run: npx ajv validate -s schemas/mcc_skr_mapping.schema.json -d src/data/mcc_skr_mapping.json --spec=draft2020 -c ajv-formats

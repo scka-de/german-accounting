@@ -30,9 +30,7 @@
     "schemas"
   ],
   "scripts": {
-    "prebuild": "mkdir -p src/data && cp skr03.json skr04.json mcc_skr_mapping.json src/data/",
     "build": "tsup",
-    "pretest": "mkdir -p src/data && cp skr03.json skr04.json mcc_skr_mapping.json src/data/",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",

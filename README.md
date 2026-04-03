@@ -111,9 +111,9 @@ The JSON files are the primary product. Download them from [GitHub Releases](htt
 
 | File | Contents |
 |------|----------|
-| [`skr03.json`](skr03.json) | 289 SKR03 accounts with enriched metadata and SKR04 cross-references |
-| [`skr04.json`](skr04.json) | 254 SKR04 accounts derived from SKR03 cross-references |
-| [`mcc_skr_mapping.json`](mcc_skr_mapping.json) | 230 MCC mappings with confidence levels and alternatives |
+| [`src/data/skr03.json`](src/data/skr03.json) | 289 SKR03 accounts with enriched metadata and SKR04 cross-references |
+| [`src/data/skr04.json`](src/data/skr04.json) | 254 SKR04 accounts derived from SKR03 cross-references |
+| [`src/data/mcc_skr_mapping.json`](src/data/mcc_skr_mapping.json) | 230 MCC mappings with confidence levels and alternatives |
 
 JSON Schemas are in [`schemas/`](schemas/) and validated by CI on every push.
 
