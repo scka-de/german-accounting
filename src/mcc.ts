@@ -79,7 +79,7 @@ export class MCCMapper {
         condition: null,
       };
       return {
-        mcc: mapping.mcc,
+        mcc,
         mcc_name: mapping.mcc_name,
         category: mapping.category,
         primary,
@@ -107,7 +107,7 @@ export class MCCMapper {
     );
 
     return {
-      mcc: mapping.mcc,
+      mcc,
       mcc_name: mapping.mcc_name,
       category: mapping.category,
       primary,

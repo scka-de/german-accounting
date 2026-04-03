@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: ["main", "scka-de/**"]
+    branches: ["main", "initial", "scka-de/**"]
   pull_request:
     branches: ["main"]
 

@@ -18,7 +18,7 @@ import { SKR03, suggestAccount } from "german-accounting";
 // Look up an account
 const konto = SKR03.get("4650");
 // { konto: "4650", name: "Bewirtungskosten", klasse: 4, typ: "aufwand",
-//   ust_relevant: true, steuerschluessel: [9, 8], skr04: "6640", ... }
+//   ust_relevant: true, steuerschluessel: [9], skr04: "6640", ... }
 
 // Categorize a card transaction by MCC
 const suggestion = suggestAccount("5812"); // restaurant
