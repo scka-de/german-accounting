@@ -1,0 +1,1 @@
+/Users/gustavo/Projects/german-accounting/.claude/skills/gstack/plan-eng-review/SKILL.md
