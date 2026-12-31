@@ -42,7 +42,8 @@ const _mapper = new MCCMapper(mccData as any);
  *
  * @param mcc - 4-digit ISO 18245 MCC code (e.g. "5812")
  * @param skr - Target chart of accounts. Defaults to "SKR03".
- * @returns MCCSuggestion with primary account and alternatives, or undefined if unmapped.
+ * @returns MCCSuggestion with primary account and alternatives, or undefined if unmapped
+ * or if the SKR04 primary account is absent from the bundled chart.
  *
  * @example
  * import { suggestAccount } from "german-accounting";
@@ -59,5 +60,11 @@ export function suggestAccount(
   mcc: string,
   skr: "SKR03" | "SKR04" = "SKR03"
 ) {
-  return _mapper.suggestAccount(mcc, skr);
+  const suggestion = _mapper.suggestAccount(mcc, skr);
+  // Never emit an SKR04 reference that callers cannot resolve in the bundled chart.
+  // Do not infer a replacement from the SKR03 cross-reference.
+  if (skr === "SKR04" && suggestion && !SKR04.exists(suggestion.primary.konto)) {
+    return undefined;
+  }
+  return suggestion;
 }

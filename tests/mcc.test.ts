@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { suggestAccount, MCCMapper } from "../src/index.js";
+import { suggestAccount, MCCMapper, SKR04 } from "../src/index.js";
 import mccData from "../src/data/mcc_skr_mapping.json";
 
 describe("suggestAccount() — basic lookup", () => {
@@ -101,6 +101,23 @@ describe("suggestAccount() — SKR04 path", () => {
     expect(skr03).toBeDefined();
     expect(skr04).toBeDefined();
     expect(skr04?.primary.konto).not.toBe(skr03?.primary.konto);
+  });
+
+  it.each(["5817", "5818"])("does not suggest an absent SKR04 account for MCC %s", (mcc) => {
+    expect(suggestAccount(mcc, "SKR04")).toBeUndefined();
+  });
+
+  it("preserves every existing SKR04 suggestion and withholds only missing accounts", () => {
+    const raw = new MCCMapper(mccData as any);
+    for (let code = 0; code < 10000; code++) {
+      const mcc = code.toString().padStart(4, "0");
+      const original = raw.suggestAccount(mcc, "SKR04");
+      const expected = original && SKR04.exists(original.primary.konto)
+        ? original
+        : undefined;
+      expect(suggestAccount(mcc, "SKR04"), mcc).toEqual(expected);
+      expect(suggestAccount(mcc), mcc).toEqual(raw.suggestAccount(mcc));
+    }
   });
 
   it("SKR04 alternatives is always empty in v0.1", () => {
