@@ -31,9 +31,6 @@ const suggestion = suggestAccount("5812"); // restaurant
 //   ust_abzug: true
 // }
 
-// SaaS subscriptions (GitHub, Slack, Notion, Figma...)
-suggestAccount("5817").primary.konto; // "4969" — Software-Nutzungsrechte
-
 // Target SKR04 instead of SKR03
 suggestAccount("5812", "SKR04").primary.konto; // "6640"
 
@@ -65,7 +62,9 @@ suggestAccount(mcc: string, skr?: "SKR03" | "SKR04"): MCCSuggestion | undefined
 
 MCC range entries (airlines `3000–3350`, hotels `3351–3500`, car rentals `3501–3999`) are expanded at load time. Any code in those ranges resolves correctly.
 
-When `skr = "SKR04"`, the primary account is the `skr04_primary` value. `name` is `null` and `alternatives` is empty (no SKR04 name data in v0.1).
+When `skr = "SKR04"`, the primary account is the `skr04_primary` value if it exists in the bundled SKR04 chart; otherwise `suggestAccount` returns `undefined` (currently MCCs 5817 and 5818). No replacement is inferred. `name` is `null` and `alternatives` is empty (no SKR04 name lookup in v0.1).
+
+**Data quality limitation:** This check protects only the package-level `suggestAccount` API against dangling SKR04 references. The raw JSON and custom `MCCMapper` instances are unchanged. A reference existing in the bundled chart does not establish accounting correctness. The community-curated 2026.1 dataset requires further review: software-related mappings using SKR03 4969 and SKR04 6838/6840 conflict with the [official DATEV SKR03 2026](https://www.datev.de/dnlexom/v2/content/files/st63581358731_de.pdf#page=25) and [SKR04 2026](https://www.datev.de/dnlexom/v2/content/files/st63581360395_de.pdf#page=25) standard charts. Do not rely on these mappings for automated bookkeeping. Validate the applicable edition, source/licensing and transaction-specific treatment with a qualified advisor before use. This defensive check is not a correction or certification of the underlying chart data.
 
 ### Types
 
