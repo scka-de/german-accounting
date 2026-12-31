@@ -1,6 +1,6 @@
 {
   "name": "german-accounting",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Machine-readable SKR03/SKR04 chart of accounts with MCC-to-account mapping for German SME accounting",
   "keywords": [
     "german-accounting",
